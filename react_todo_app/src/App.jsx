@@ -1,14 +1,25 @@
-import { useState } from 'react'
-import './App.css'
+import { useState } from "react";
+import Navbar from "./components/Navbar";
+
+// import "./App.css";
 
 function App() {
-  return (
-    <div className="min-h-screen flex items-center justify-center bg-slate-900">
-      <h1 className="text-4xl font-bold text-green-400">
-        React To-Do App 🚀
-      </h1>
+    return (
+      <>
+      <Navbar/>
+    <div className="container mx-auto bg-violet-100 p-4 rounded-md mt-2">
+      <h1>Your tasks</h1>
+
+      <div className="todos">
+        <div className="todo">
+          
+        </div>
+
+      </div>
     </div>
-  )
+    
+    </>
+  );
 }
 
-export default App
+export default App;
